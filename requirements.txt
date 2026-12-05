@@ -1,0 +1,6 @@
+matplotlib==3.10.8
+numpy==2.3.1
+scipy==1.16.3
+Pillow==12.2.0
+xlrd==2.0.2
+openpyxl==3.1.5
