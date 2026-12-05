@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+三维绘图_界面设置.json
+output/
+三维绘图_*/
+钻孔绘图_*/
